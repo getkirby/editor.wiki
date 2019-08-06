@@ -31,18 +31,18 @@ The editor stores its content as JSON. To convert it to HTML you can use the `bl
 
 The Kirby Editor comes with a set of default block types to create rich content.
 
-- Code
-- Heading 1
-- Heading 2
-- Heading 3
-- Image
-- KirbyText
-- Line
-- Numbered List
-- Unordered List
-- Quote
-- Text
-- Video
+- [Code](./Block-types#code)
+- [Heading 1](./Block-types#heading-1)
+- [Heading 2](./Block-types#heading-2)
+- [Heading 3](./Block-types#heading-3)
+- [Image](./Block-types#image)
+- [KirbyText](./Block-types#kirbytext)
+- [Line](./Block-types#line)
+- [Numbered list](./Block-types#numbered-list)
+- [Unordered list](./Block-types#unordered-list)
+- [Quote](./Block-types#quote)
+- [Text](./Block-types#text)
+- [Video](./Block-types#video)
 
 [Read more …](./Block-types)
 
