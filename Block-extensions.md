@@ -117,7 +117,7 @@ editor.block("intro", {
 
 ## Custom Block Models
 
-A block plugin can load a custom block class for its type. This adds additional possibilities to change the behaviour and API response of the [Block object](https://github.com/bastianallgeier/editor/wiki/Block-object). 
+A block plugin can load a custom block class for its type. This adds additional possibilities to change the behaviour and API response of the [Block object](Block-object). 
 
 In order for the editor to pick up your custom block model class, the class name must follow this scheme
 
