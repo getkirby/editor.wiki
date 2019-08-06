@@ -22,7 +22,7 @@ All snippets for editor blocks must be located in `site/snippets/editor`. If the
 Each block snippet receives a number of default block variables that you can use to create the HTML for the block.
 
 #### `$block`
-The entire block object
+The entire [block object](https://github.com/bastianallgeier/editor/wiki/Block-object)
 
 #### `$content`
 The main content of the block is a field object
