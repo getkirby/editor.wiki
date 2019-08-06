@@ -44,7 +44,7 @@ The Kirby Editor comes with a set of default block types to create rich content.
 - Text
 - Video
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-Types)
+[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-types)
 
 ## Custom HTML output
 
