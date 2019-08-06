@@ -23,6 +23,13 @@ Kirby::plugin('yourname/custom-block', [
 ]);
 ```
 
+The snippet can contain any HTML for the block. Check out the [block snippets guide](https://github.com/bastianallgeier/editor/wiki/Block-snippets) for all available variables in snippets. 
+
+```html
+<!-- /site/plugins/custom-block/snippets/custom.php -->
+<p>Hello world</p>
+```
+
 ## Registering your block Vue component
 
 You must use the `editor.block` registering method to create a new block type. As the first argument, you pass the type for the block. This will also correspond with the loaded snippet. As a second argument, you can pass the Vue component definition object. 
