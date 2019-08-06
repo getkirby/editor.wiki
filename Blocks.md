@@ -39,6 +39,12 @@ A code block can be used to add code examples to your document, which will be re
 </figure>
 ```
 
+### KirbyText
+
+```
+<!-- Your custom markdown -->
+```
+
 ### Line
 
 ```html
