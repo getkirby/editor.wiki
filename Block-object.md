@@ -26,6 +26,10 @@ Checks if there's a next block
 
 Checks if there's a previous block
 
+#### `$block->html()`
+
+Renders the Block 
+
 #### `$block->id()`
 
 Returns the unique block ID. This can be used to create hashed links to each block for example.
@@ -73,6 +77,10 @@ Returns a `Blocks` collection with all previous blocks
 #### `$block->siblings()`
 
 Returns the `Blocks` collection with all siblings
+
+#### `$block->toArray()`
+
+Converts the block to a simple array, which is used for the panel API and also stored in the final JSON from the editor.
 
 #### `$block->type()`
 
