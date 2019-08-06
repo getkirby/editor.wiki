@@ -15,7 +15,7 @@ fields:
     type: editor
 ```
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Blueprint-setup)
+[Read more …](./Blueprint-setup)
 
 ## In your templates
 
