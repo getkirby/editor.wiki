@@ -53,3 +53,7 @@ You can customize the HTML output of each block individually with custom block s
 [Read more …](https://github.com/bastianallgeier/editor/wiki/Custom-HTML-output)
 
 ## Block extensions
+
+The editor can be extended with custom block plugins. 
+
+[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-extensions)
