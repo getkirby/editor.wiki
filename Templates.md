@@ -16,10 +16,10 @@ The `blocks` field method returns a `Blocks` collection, which can either be con
 <?php endforeach ?>
 ```
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-collection)
+[Read more …](Block-collection)
 
 ## Block object
 
-Each block in the `Blocks` collection is a `Block` object, which has a set of methods you can use in your template or [custom block snippets](https://github.com/bastianallgeier/editor/wiki/Block-snippets). 
+Each block in the `Blocks` collection is a `Block` object, which has a set of methods you can use in your template or [custom block snippets](Block-snippets). 
 
-[Read more…](https://github.com/bastianallgeier/editor/wiki/Block-object)
+[Read more…](Block-object)
