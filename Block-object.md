@@ -88,20 +88,6 @@ Returns the block type. This also refers to the loaded snippet in `/site/snippet
 
 ## Custom Block Models
 
-A block plugin can load a custom block class for its type. This adds additional possibilities to change the behaviour and API response of a block. 
+A block plugin can load a custom block class for its type. This adds additional possibilities to change the behaviour and API response of a `Block` object. 
 
-In order for the editor to pick up your custom block model class, the class name must follow this scheme
-
-`Kirby\Editor\{$type}Block`
-
-Here's an example from the image block: 
-
-`Kirby\Editor\ImageBlock`
-
-We recommend to load custom block classes with our `load()` helper in your `index.php`
-
-```php
-load([
-  'kirby\editor\customblock' => __DIR__ . '/CustomBlock.php'
-]);
-```
+[Read more…](https://github.com/bastianallgeier/editor/wiki/Block-extensions#custom-block-models)
