@@ -90,4 +90,4 @@ Returns the block type. This also refers to the loaded snippet in `/site/snippet
 
 A block plugin can load a custom block class for its type. This adds additional possibilities to change the behaviour and API response of a `Block` object. 
 
-[Read more…](https://github.com/bastianallgeier/editor/wiki/Block-extensions#custom-block-models)
+[Read more…](Block-extensions#custom-block-models)
