@@ -25,7 +25,7 @@ The editor stores its content as JSON. To convert it to HTML you can use the `bl
 <?= $page->text()->blocks() ?>
 ```
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Templates)
+[Read more …](./Templates)
 
 ## Block types
 
@@ -44,16 +44,16 @@ The Kirby Editor comes with a set of default block types to create rich content.
 - Text
 - Video
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-types)
+[Read more …](./Block-types)
 
 ## Block snippets
 
 You can customize the HTML output of each block individually with custom block snippets. All snippets for editor blocks must be located in `/site/snippets/editor`. 
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-snippets)
+[Read more …](./Block-snippets)
 
 ## Block extensions
 
 The editor can be extended with custom block plugins. 
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-extensions)
+[Read more …](./Block-extensions)
