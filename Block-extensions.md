@@ -23,7 +23,7 @@ Kirby::plugin('yourname/custom-block', [
 ]);
 ```
 
-The snippet can contain any HTML for the block. Check out the [block snippets guide](https://github.com/bastianallgeier/editor/wiki/Block-snippets) for all available variables in snippets. 
+The snippet can contain any HTML for the block. Check out the [block snippets guide](Block-snippets) for all available variables in snippets. 
 
 ```html
 <!-- /site/plugins/custom-block/snippets/custom.php -->
