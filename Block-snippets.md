@@ -21,14 +21,14 @@ All snippets for editor blocks must be located in `site/snippets/editor`. If the
 
 Each block snippet receives a number of default block variables that you can use to create the HTML for the block.
 
-### `$block`
+#### `$block`
 The entire block object
 
-### `$content`
+#### `$content`
 The main content of the block is a field object
 and has full access to all field methods
 
-### `$attrs`
+#### `$attrs`
 An object of all available attributes.
 All attributes are field objects and have
 full access to all field methods. You can
@@ -36,8 +36,8 @@ fetch non existing attributes without risk
 and check with isEmpty or isNotEmpty if they
 exist or have some content
 
-### `$prev`
+#### `$prev`
 The previous block object if available
 
-### `$next`
+#### `$next`
 The next block object if available
