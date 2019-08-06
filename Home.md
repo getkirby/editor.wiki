@@ -2,19 +2,9 @@ Kirby Editor is a new type of WYSIWYG editor for Kirby. It's a mixture between a
 
 ## Installation
 
-### Download
+[Download](https://github.com/bastianallgeier/editor/releases) and copy this repository to `/site/plugins/editor`.
 
-Download and copy this repository to `/site/plugins/editor`.
-
-### Git submodule
-
-```
-git submodule add https://github.com/bastianallgeier/editor.git site/plugins/editor
-```
-
-## Usage
-
-### Blueprint setup
+## Blueprint setup
 
 Once the plugin is installed, you can use the new `editor` field type in your blueprints:
 
@@ -25,16 +15,41 @@ fields:
     type: editor
 ```
 
-### In your templates
+[Read more …](https://github.com/bastianallgeier/editor/wiki/Blueprint-setup)
+
+## In your templates
 
 The editor stores its content as JSON. To convert it to HTML you can use the `blocks` field method in your templates.
 
-```
+```php
 <?= $page->text()->blocks() ?>
 ```
 
+[Read more …](https://github.com/bastianallgeier/editor/wiki/Templates)
+
 ## Block types
 
+The Kirby Editor comes with a set of default block types to create rich content.
+
+- Code
+- Heading 1
+- Heading 2
+- Heading 3
+- Image
+- KirbyText
+- Line
+- Numbered List
+- Unordered List
+- Quote
+- Text
+- Video
+
+[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-Types)
+
 ## Custom HTML output
+
+You can customize the HTML output of each block individually with custom block snippets. All snippets for editor blocks must be located in `/site/snippets/editor`. 
+
+[Read more …](https://github.com/bastianallgeier/editor/wiki/Custom-HTML-output)
 
 ## Block extensions
