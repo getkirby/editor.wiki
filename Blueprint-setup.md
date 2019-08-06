@@ -23,3 +23,7 @@ fields:
       - paragraph
       - image
 ```
+
+## Replacing a textarea
+
+You can switch a textarea field to the new editor field and the content should be converted to blocks automatically. 
