@@ -95,3 +95,7 @@ export default {
 }
 </style>
 ```
+
+## Plugin examples
+
+You can find a set of plugin examples here: https://github.com/bastianallgeier/editor/tree/master/examples
