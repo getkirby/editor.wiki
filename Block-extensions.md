@@ -25,6 +25,8 @@ Kirby::plugin('yourname/custom-block', [
 
 ## Registering your block Vue component
 
+You must use the `editor.block` registering method to create a new block type. As the first argument, you pass the type for the block. This will also correspond with the loaded snippet. As a second argument, you can pass the Vue component definition object. 
+
 ```js 
 // /site/plugins/custom-block/index.js
 
@@ -33,4 +35,63 @@ editor.block("custom", {
   icon: "alert",
   template: "<p>Hello world</p>"
 });
+```
+
+The passed object is a regular Vue component definition with a few additional options. 
+
+### `label`
+
+The label is used in the dropdown menu of the editor. 
+
+### `icon`
+
+The icon will be used in the dropdown menu of the editor. You can use all icons from our reference: https://getkirby.com/docs/reference/panel/icons
+
+## CSS
+
+The editor wraps each block in a generic wrapper div with a CSS class that follows this scheme: 
+
+`k-editor-$type-block`
+
+You can use this to create scoped CSS for your block plugin. 
+
+```css
+/* /site/plugins/custom-block/index.css */
+.k-editor-custom-block p {
+  background: red;
+}
+```
+
+## Single file components
+
+If you prefer to have a build process and use Vue single file components you can pass your component directly to the `editor.block` method: 
+
+```js
+// /site/plugins/custom-block/index.js
+
+import CustomBlock from "./components/CustomBlock.vue"
+
+editor.block("custom", CustomBlock);
+```
+
+The script block of your single file component must contain the additional block attributes though. 
+
+```js
+<template>
+  <p>Hello world</p>
+</template>
+
+<script>
+// /site/plugins/custom-block/src/components/CustomBlock.vue
+export default {
+  label: "Custom",
+  icon: "alert"
+}
+</script>
+
+<style>
+.k-editor-custom-block p {
+  background: red;
+}
+</style>
 ```
