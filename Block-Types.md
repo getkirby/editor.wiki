@@ -1,8 +1,6 @@
 The Kirby Editor comes with a set of default block types to create rich content. 
 
-## Block types
-
-### Code
+## Code
 
 A code block can be used to add code examples to your document, which will be rendered in a HTML code block: 
 
@@ -10,25 +8,25 @@ A code block can be used to add code examples to your document, which will be re
 <pre><code>Your code</code></pre>
 ```
 
-### Heading 1
+## Heading 1
 
 ```html
 <h1 id="your-headline">Your headline</h1>
 ```
 
-### Heading 2
+## Heading 2
 
 ```html
 <h2>Your headline</h2>
 ```
 
-### Heading 3
+## Heading 3
 
 ```html
 <h3>Your headline</h3>
 ```
 
-### Image
+## Image
 
 ```html
 <figure>
@@ -39,19 +37,19 @@ A code block can be used to add code examples to your document, which will be re
 </figure>
 ```
 
-### KirbyText
+## KirbyText
 
 ```
 <!-- Your custom markdown -->
 ```
 
-### Line
+## Line
 
 ```html
 <hr>
 ```
 
-### Numbered List
+## Numbered List
 
 ```html
 <ol>
@@ -61,7 +59,7 @@ A code block can be used to add code examples to your document, which will be re
 </ol>
 ```
 
-### Ordered List
+## Unordered List
 
 ```html
 <ul>
@@ -71,7 +69,7 @@ A code block can be used to add code examples to your document, which will be re
 </ul>
 ```
 
-### Quote
+## Quote
 
 ```html
 <blockquote>
@@ -79,13 +77,13 @@ A code block can be used to add code examples to your document, which will be re
 </blockquote>
 ```
 
-### Text
+## Text
 
 ```html
 <p>Your text</p>
 ```
 
-### Video
+## Video
 
 ```html
 <figure>
