@@ -103,6 +103,18 @@ export default {
 </style>
 ```
 
+## Extending existing block types
+
+You can extend any existing block component. This is perfect when you want to add custom styling or custom methods to an already existing block type. 
+
+```js
+editor.block("intro", {
+  extends: "paragraph",
+  label: "Intro",
+  icon: "text"
+});
+```
+
 ## Custom Block Models
 
 A block plugin can load a custom block class for its type. This adds additional possibilities to change the behaviour and API response of the [Block object](https://github.com/bastianallgeier/editor/wiki/Block-object). 
