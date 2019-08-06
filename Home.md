@@ -46,11 +46,11 @@ The Kirby Editor comes with a set of default block types to create rich content.
 
 [Read more …](https://github.com/bastianallgeier/editor/wiki/Block-types)
 
-## Custom HTML output
+## Block snippets
 
 You can customize the HTML output of each block individually with custom block snippets. All snippets for editor blocks must be located in `/site/snippets/editor`. 
 
-[Read more …](https://github.com/bastianallgeier/editor/wiki/Custom-HTML-output)
+[Read more …](https://github.com/bastianallgeier/editor/wiki/Block-snippets)
 
 ## Block extensions
 
