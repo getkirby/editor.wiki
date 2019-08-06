@@ -103,6 +103,26 @@ export default {
 </style>
 ```
 
+## Custom Block Models
+
+A block plugin can load a custom block class for its type. This adds additional possibilities to change the behaviour and API response of the [Block object](https://github.com/bastianallgeier/editor/wiki/Block-object). 
+
+In order for the editor to pick up your custom block model class, the class name must follow this scheme
+
+`Kirby\Editor\{$type}Block`
+
+Here's an example from the image block: 
+
+`Kirby\Editor\ImageBlock`
+
+We recommend to load custom block classes with our `load()` helper in your `index.php`
+
+```php
+load([
+  'kirby\editor\customblock' => __DIR__ . '/CustomBlock.php'
+]);
+```
+
 ## Plugin examples
 
 You can find a set of plugin examples here: https://github.com/bastianallgeier/editor/tree/master/examples
