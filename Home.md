@@ -1,5 +1,9 @@
 Kirby Editor is a new type of WYSIWYG editor for Kirby. It's a mixture between a regular WYSIWYG and a block editor to bring together the best parts of both worlds in a user-friendly interface.
 
+## How does it look like? 
+
+![Kirby Editor](https://user-images.githubusercontent.com/24532/62720884-4665e400-ba0b-11e9-9ece-3e756c8b6b4a.png)
+
 ## Installation
 
 [Download](https://github.com/bastianallgeier/editor/releases) and copy this repository to `/site/plugins/editor`.
