@@ -6,7 +6,15 @@ Kirby Editor is a new type of WYSIWYG editor for Kirby. It's a mixture between a
 
 ## Installation
 
+### Manual
+
 [Download](https://github.com/bastianallgeier/editor/releases) and copy this repository to `/site/plugins/editor`.
+
+### Composer
+
+```
+composer require getkirby/editor
+```
 
 ## Requirements
 
