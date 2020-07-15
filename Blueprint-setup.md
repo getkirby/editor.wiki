@@ -24,6 +24,21 @@ fields:
       - image
 ```
 
+### `disallowed`
+
+Instead of specifying allowed blocks, you can also set a list of `disallowed` blocks. **Both options (allowed and disallowed) cannot be mixed though**
+
+```yaml
+fields:
+  text:
+    label: Editor
+    type: editor
+    disallowed: 
+      - h1
+      - paragraph
+      - image
+```
+
 ## Replacing a textarea
 
 You can switch a textarea field to the new editor field and the content should be converted to blocks automatically. 
